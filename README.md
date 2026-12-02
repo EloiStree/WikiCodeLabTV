@@ -39,4 +39,9 @@ I am not teaching you how to code. I am teaching you what a bit, a byte, a UDP p
 ---------------------
 
 
+Want to support this project:
+- Send me beer here [https://buymeacoffee.com/apintio](https://buymeacoffee.com/apintio)
+- Hire me to teach code for 2-5 days.
 
+You have any questions, ping me on Discord:  
+- https://discord.gg/uKwNN2ECJH   
