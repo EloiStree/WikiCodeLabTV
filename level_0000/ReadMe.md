@@ -1,22 +1,17 @@
-# Level 0
+# Level 0000: Hello Manual
 
-> bienvenue, welcome, welkom, welkom, willkommen, bienvenido, benvenuto, bem-vindo, ahlan wa sahlan, huān yíng, yōkoso, hwanyeonghamnida, dobro požalovat', kalós orísate, hoş geldiniz, svāgat hai, baruch haba, witaj, välkommen, velkommen, tervetuloa, karibu, dalal ak jàmm, boyeyi bolamu, benvingut, bine ai venit, chào mừng, bienvenue, degemer mad, bonvenon, welkom, mirë se vini, dobre doshâl, dobro došli, vítejte, laskavo prosymo, gratus mihi venis?
+**Goal:** Read manual,prompt or search on Google how to send "Hello World" to the port 2501 for UDP or 2503 for Websocket.
 
-This tutorial is in English by default, but could be translated later on in the developement, in the folder language.
+If you are here it means that you downloaded the game Code Lab TV.   
+You are ready learn by practicing code in your favorite coding language.   
 
+You could be learning  C#, Rust, Python, C++...   
+Could be in a game engine like Unity, Godot, Unreal Engine...   
+The idea is the same.   
 
-If you  were here it means that you downloaded the game Code Lab TV and you want to learn by praticing code in your favority language.
-
-You could be learning  C#, Rust, Python, C++..
-In Unity, Godot, Unreal Engine...
-
-The idea is the same.
-
-To play my game, we will try to speak the same language: bit and bytes.  
-And a bit of electricity and math 😜   
-
-But to do that you need to send those bytes to the game.
+To play the game we will try to speak the same language: bit and bytes.    
 We do that by using UDP message
+
 
 No need in this level to have a meaning to those message.
 I just want to check that you can communicate with my game.
@@ -42,5 +37,15 @@ Ping me on Discord if your language is not there:
 
 
 
+----------------
+
+## UDP Learner
+
+To Add.
 
 
+----------------
+
+## Websocket Learner
+
+To Add.
