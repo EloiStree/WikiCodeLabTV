@@ -12,20 +12,17 @@ The idea is the same.
 To play the game we will try to speak the same language: bit and bytes.    
 We do that by using UDP message
 
+To do that, you need a code that send a message to a IP Address and a port.   
+They are display on the screen of the game.
 
-No need in this level to have a meaning to those message.
-I just want to check that you can communicate with my game.
-
-To do that, you need a code that send a message to a IP Address and a port.
-
-They are display on the screen of the game
-
-The IP is some number that represent your phone or your computer on the network of your home/school.
+The IPV4 is some number that represent your phone or your computer on the network of your home/school.
+The Port is a number on you computer that redirect message to an application.
 
 
-**Prompt:**
+**AI Prompt:**
 ```
-How in the language  [insert your language] can I send UDP message to this IPV4 and port address 192.168.x.x port 2501
+How in the language  [insert your language] can I send UDP message to this IPV4 and port address 192.168.x.x port 2501.
+The message to send is "Hello World" in UTF-8
 ```
 
 You can have hint by looking in the code folder, if you need sample.
@@ -33,9 +30,7 @@ You can have hint by looking in the code folder, if you need sample.
 Ping me on Discord if your language is not there:
 - https://discord.gg/uKwNN2ECJH
 
-(If you language or game engine support UDP or Websocket client you can play my game.)
-
-
+(If you language or game engine support UDP or Websocket client you can play the game.)
 
 ----------------
 
