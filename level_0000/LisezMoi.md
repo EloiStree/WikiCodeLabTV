@@ -1,13 +1,260 @@
-Bienvenu a vous ;)
+# Bienvenue à toi ;)
 
-Si vous ne savez pas parler anglais, cest que vous etes debutant.
-Et que vous etes jeunes, mes explications seront donc plus facile et plus direct.
+Si tu ne sais pas parler anglais, c'est que tu es débutant.
+Et que tu es jeune 😜
 
-Si vous voulez apprendre plus, hesitez pas a lire la version anglaise.
+Mes explications seront donc plus faciles et plus directes.
+
+Si tu veux apprendre plus, n'hésite pas à lire la version anglaise.
+
+Allons apprendre à coder.
 
 
 ------------------
 
+Le but de mon jeu est de te faire pratiquer le code 🧑‍💻 en apprenant un peu sur la robotique 🤖
 
-Je me rejouis de vous apprendre la programmation 🧑‍💻 et la robotique 🤖 a travers mon jeu.
+Il existe des centaines de langages : Python, C#, C++, Javascript, Rust, ...
+Mais ils ont tous les mêmes concepts de base.
+
+Si tu en connais un, tu peux lire/écrire les autres avec l'aide d'une IA.
+
+Je t'invite à en choisir un, Pokémon 🐦‍🔥
+Choisis judicieusement 😋.
+
+Si tu veux apprendre un langage pour les 10-20 années à venir : Rust (difficile)
+Si tu veux travailler avec Unity : C#
+Si tu veux faire des jeux Roblox ou des addons Warcraft : LUA
+Si tu veux faire de la robotique : Rust ou C++
+Si tu veux faire du code rapide à coder mais lent à exécuter : Python
+Si tu veux travailler chez Google 🧨 : C++ ou Rust
+Si tu veux faire des sites web : Javascript, Typescript ou Rust
+Si tu veux faire des jeux moddables : GDScript.
+Si tu ne sais pas quoi choisir : Python
+
+
+
+**Indice de l'exercice :**
+> Envoie un message "Hello World" en texte au jeu
+
+
+**But de l'exercice :**
+> La qualité première d'un codeur est de savoir chercher sur Internet la documentation, que ce soit avec Google ou en utilisant des IA. On passe notre vie à étudier et à se documenter. Des fois, c'est aussi simple que de lire un manuel.
+
+
+🪄 Il faut s'imaginer un magicien dans sa tour.   
+On passe des jours à lire des grimoires et à pratiquer des potions.   
+Et quand on sort de notre tour, on sait faire des boules de feu 🔥  
+Ici, nous, on saura faire des robots 🤖.  
+
+-------------
+
+# Prompt
+
+> Comment envoie-t-on des messages texte à l'adresse IP {ajouter l'adresse affichée dans le jeu} et au port {ajouter le port affiché dans le jeu} via UDP avec le langage {ajouter le langage que vous avez choisi}. Le texte est "Hello World"
+
+# Manuel
+
+Pour parler avec le jeu, il faut lui envoyer des messages.
+Exemple : "10101101111101100101010111101101"
+
+Zéro et un, c'est ce que l'on appelle un bit.
+Et si vous en utilisez plusieurs, c'est un groupe (tableau) de bits.
+
+Les ordinateurs fonctionnent avec des groupes de 8 bits.
+Ce que l'on appelle un byte.
+Exemple : "10101101 11110110 01010101 11101101"
+
+Si je veux vous dire bonjour ("hi" en anglais), 
+ça donnerait : "01101000 01101001"
+
+Vous pouvez tester cela ici :
+https://www.rapidtables.com/convert/number/ascii-to-binary.html
+
+Ça vient des vieilles années 1970-1980 avec un concept appelé ASCII / UTF-8 :
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/e4b5ac07-33e0-4d0c-944b-dd73acba01d0" />
+
+On va jouer avec les bits et les bytes dans l'exercice suivant.
+Nous, on veut juste envoyer les messages "Hello World"
+
+
+---------
+
+On va donc utiliser le code d'autres personnes qui connaissent ce que sont ASCII, les bytes et l'envoi de messages sur le réseau.
+
+Essayons en Python et C#/Unity, et je vous donnerai un exemple pour tous les langages principaux en bas de page.
+
+---------
+
+On veut envoyer un message à une application qui attend un message : le jeu.
+C'est ce que l'on appelle le réseau : transporter des messages entre ordinateurs et applications.
+
+On utilise donc le code d'un développeur qui sait ce qu'est le réseau.
+
+``` py
+import socket
+```
+
+----
+
+Ce dont ce gars a besoin pour transporter votre message, c'est de savoir : sur quel ordinateur ?
+C'est ce que l'on appelle l'adresse IPv4.
+``` py
+import socket
+quel_ordinateur = "127.0.0.1"
+```
+
+On a créé un tiroir `quel_ordinateur` et on y stocke un texte avec l'adresse.
+Elle est affichée sur l'écran du jeu dans le niveau 0.
+
+Remplacez 127.0.0.1 par l'adresse affichée.
+
+---- 
+
+Ce dont le gars a besoin, c'est de savoir à quelle application on envoie le message.
+Et mon jeu a dit : "C'est le port 2501" (affiché sur l'écran).
+
+Préparons ça.
+``` py
+import socket
+quel_ordinateur = "127.0.0.1"
+quel_application = 2501
+```
+Comme c'est un chiffre, on n'a pas besoin des "" ("je suis un texte").
+
+----------
+
+
+Ce que l'on veut envoyer comme message, c'est "Hello World".
+
+``` py
+import socket
+quel_ordinateur = "127.0.0.1"
+quel_application = 2501
+le_message="Hello World"
+```
+Mais en format binaire (des uns et des zéros par groupes de 8 bits).
+On va demander à un autre gars de convertir ça en UTF-8.
+
+
+``` py
+import socket
+quel_ordinateur = "127.0.0.1"
+quel_application = 2501
+le_message="Hello World"
+le_message_en_utf8= "Hello World".encode("utf-8")
+```
+
+Il ne reste plus qu'à lui envoyer un message.
+Pour le moment, ne cherchez pas à comprendre ce que ça veut dire, mais ça ressemble à ça :
+
+```
+def envoyer_du_binaire(message_en_byte):
+    with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as client:
+        client.sendto( message_en_byte , ("127.0.0.1",2501) )
+```
+
+
+
+Ça donnerait cela en solution :
+``` py
+import socket
+quel_ordinateur = "127.0.0.1"
+quel_application = 2501
+le_message = "Hello World"
+le_message_en_utf8 = le_message.encode("utf-8")
+
+def envoyer_du_binaire(message_en_byte):
+    with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as client:
+        client.sendto(
+            message_en_byte,
+            (quel_ordinateur, quel_application)
+        )
+        
+envoyer_du_binaire(le_message_en_utf8)
+```
+
+OK, OK... On est d'accord, mais comment fait-on pour le faire "exécuter" ?
+Bah, il nous faut un exécuteur.
+Un interpréteur.
+
+Allons installer ça sur votre ordinateur.
+
+Allons sur le site de Python :
+https://www.python.org/downloads/
+
+Et on va télécharger la version dont on a besoin.
+<img width="485" height="180" alt="image" src="https://github.com/user-attachments/assets/53b49aed-3345-477a-bf9b-91bde09f59d9" />
+Ici, Windows dans mon exemple.
+https://www.python.org/downloads/windows/
+
+Il nous faut la version 64 bits qui s'installe toute seule.
+<img width="390" height="283" alt="image" src="https://github.com/user-attachments/assets/c50a72e6-52f4-4be5-bcec-0e7403aceebd" />
+
+Et c'est parti pour installer Python.
+
+Exemple de comment on fait sur Windows :
+https://youtu.be/PFDzg7kq8Tk?t=180
+
+Des tutoriels sur YouTube : `install python debutant windows`      
+https://www.youtube.com/results?search_query=insall+python+debutant   
+
+
+Je vous conseille d'installer Visual Studio Code pour apprendre à coder :
+https://code.visualstudio.com/
+
+Je vais arrêter le tutoriel écrit ici.
+Car maintenant, c'est à vous d'assembler les derniers bouts du puzzle.
+
+Je vais faire une vidéo de solution pour vous montrer si vous n'y arrivez pas.
+
+Il y a une solution à tous les niveaux ici :   
+https://github.com/EloiStree/SolutionCodeLabTV   
+(Mais ne l'utilisez que si vous êtes perdu)   
+
+
+
+
+-----------
+
+# Godot et Python/Rust
+
+Je vous conseille d'apprendre le Python, car il est simple et existera toujours dans 20 ans.   
+
+Mais mes exemples seront en GDScript pour la suite, car Godot tourne partout de la même manière :
+Linux, Mac, Raspberry Pi, Windows, Android, Steam OS...   
+En plus d'être simple à installer.   
+
+Si vous apprenez à coder pour "travailler" et gagner de l'argent,
+encore plus si vous voulez faire de la robotique performante,
+c'est très difficile, mais c'est une garantie pour votre avenir d'apprendre le Rust.
+
+(Note : mes étudiants adultes sont, eux, sur C# pour Unity.)
+
+
+# Rendez vous dans le niveau 0001
+
+Je vous laisse travailler.
+On se retourve dans le niveau 1
+Quand vous aurez trouvez comment envoyer le message "Hello World" au jeu
+
+
+--------------
+
+Envoyez des bytes en:
+- Python sous Visual Studio Code: [-To Add->](https://youtu.be/dQw4w9WgXcQ?list=RDdQw4w9WgXcQ)
+- C# Console sur Visual Studio: [-To Add->](https://youtu.be/dQw4w9WgXcQ?list=RDdQw4w9WgXcQ)
+- C# sous Unity [-To Add->](https://youtu.be/dQw4w9WgXcQ?list=RDdQw4w9WgXcQ)
+- GDScript sous Godot [-To Add->](https://youtu.be/dQw4w9WgXcQ?list=RDdQw4w9WgXcQ)
+- Rust
+  - Sous Window [-To Add->](https://youtu.be/dQw4w9WgXcQ?list=RDdQw4w9WgXcQ)
+  - Sous Ubunty [-To Add->](https://youtu.be/dQw4w9WgXcQ?list=RDdQw4w9WgXcQ)
+  - Sous Steam OS [-To Add->](https://youtu.be/dQw4w9WgXcQ?list=RDdQw4w9WgXcQ)
+  - Sous Steam OS Machine [-To Add->](https://youtu.be/dQw4w9WgXcQ?list=RDdQw4w9WgXcQ)
+  - Sous Steam OS Frame [-To Add->](https://youtu.be/dQw4w9WgXcQ?list=RDdQw4w9WgXcQ)
+  - Sous Mac [-To Add->](https://youtu.be/dQw4w9WgXcQ?list=RDdQw4w9WgXcQ)
+  - Sous Raspberry Pi [-To Add->](https://youtu.be/dQw4w9WgXcQ?list=RDdQw4w9WgXcQ)
+  
+
+
 
