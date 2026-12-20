@@ -50,7 +50,7 @@ Si tu ne sais pas quoi choisir : Python
 🪄 Il faut s'imaginer un magicien dans sa tour.     
 On passe des jours à lire des grimoires et à pratiquer des potions.     
 Et quand on sort de notre tour, on sait faire des boules de feu 🔥    
-Ici, nous, on saura faire des robots 🤖.    
+Ici, nous, on saura faire des robots 🤖 et des jeux 🕹️    
 
 -------------
 
