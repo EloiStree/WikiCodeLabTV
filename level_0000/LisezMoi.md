@@ -1,13 +1,13 @@
-# Bienvenue à toi ;)
+# Bienvenue à toi 🥳
 
-Si tu ne sais pas parler anglais, c'est que tu es débutant.
-Et que tu es jeune 😜
+Si tu ne sais pas parler anglais, c'est que tu es débutant.    
+Et que tu es jeune 😜    
 
-Mes explications seront donc plus faciles et plus directes.
+Mes explications seront donc plus faciles et plus directes.   
 
-Si tu veux apprendre plus, n'hésite pas à lire la version anglaise.
-
-Allons apprendre à coder.
+Si tu veux apprendre plus, n'hésite pas à lire la version anglaise.   
+  
+Allons apprendre à coder.   
 
 
 ------------------
