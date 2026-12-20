@@ -56,6 +56,10 @@ Ici, nous, on saura faire des robots 🤖 et des jeux 🕹️
 
 # Prompt
 
+Un prompt, c'est une question à poser à l'IA.
+
+Tu peux, par exemple, copier ce message pour obtenir des informations sur la manière de résoudre l'exercice, puis discuter avec une IA du sujet.
+
 > Comment envoie-t-on des messages texte à l'adresse IP {ajouter l'adresse affichée dans le jeu} et au port {ajouter le port affiché dans le jeu} via UDP avec le langage {ajouter le langage que vous avez choisi}. Le texte est "Hello World"
 
 # Manuel
