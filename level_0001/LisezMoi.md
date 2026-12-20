@@ -1,75 +1,87 @@
 Saluuuttt....
 
-Tu y es arrivez 👀
+Tu y es arrivé 👀
 
 Nice 🤟
 
+Ok, t’es motivé.  
+C’est bon, ça.
 
-Ok, t es motiver.
-C est bon ca.
+Je t’ai parlé de bits et de bytes.
 
-Je t ai parler de bit et de bytes.
-
-En informatique le bit, c est un peu ce que lon peu appleler un `boolean`
+En informatique, le bit, c’est un peu ce que l’on peut appeler un `boolean`.  
 Un vrai ou faux.
 
-Faux c est zero
-Vrai c est le reste.
+Faux, c’est zéro.  
+Vrai, c’est le reste.
 
-Comme un bit ca n est jamais seul.
+Comme un bit, ça n’est jamais seul.
 
 On a 8 bits.
 
-Donc 
-- faux c'est donc `00000000`
-- vrai c'est:
+Donc :
+- Faux, c’est donc `00000000`
+- Vrai, c’est :
   - `10101010`
   - `11111111`
   - `00000001`
-  - ...  
+  - ...
 
+On va donc jouer à un jeu qui consiste à allumer et éteindre une LED.  
+Une petite lumière utilisée dans un projet d’électronique.
 
-On va donc jouer un jeu qui est d allumer et eteindre un led.
-Une petit lumiere utiliser dans le projet d electornic.
+Vrai : il y a du courant qui passe (un circuit fermé).  
+Faux : le courant est coupé (un circuit ouvert).
 
-Vrai, il y a du courant qui passe (un circuit fermer)
-Faux, le courant et couper. ( un circuit ouvert)
+Je t’invite à envoyer `00000000` et `00000001` pour voir ce que ça donne avec ton code.
 
-Je t invite a envoyer `00000000` et `00000001` pour voir avec ton code.
-
-Va y j attend.⏲️
+Vas-y, j’attends. ⏲️
 
 -----------------
 
-Ok, tu viens d allumer et etaindre la lampe.
-Pour passer niveau suivant, il faut que tu clignote la led 3 fois en moins d une seconde.
-Mais pas trop vite car le jeu doit voir que la lumiere clignote.
+Ok, tu viens d’allumer et d’éteindre la lampe.
 
+Pour passer au niveau suivant, il faut que tu fasses clignoter la LED 3 fois en moins d’une seconde.  
+Mais pas trop vite, car le jeu doit voir que la lumière clignote.
 
-Je vais te passer deux trois code pour attendre dans different language.
+Je vais te passer deux ou trois codes pour faire attendre ton programme dans différents langages.  
 Je te laisse faire la suite 😘
 
-Python:
-```
-```
-
-C#:
-```
+**Python:**
+```python
+import time
+time.sleep(0.5)
 ```
 
-Unity:
-```
-```
-
-Godot:
-```
+**C#:**
+```csharp
+Thread.Sleep(500);
 ```
 
-Rust:
+**Unity:**
+```csharp
+yield return new WaitForSeconds(0.5f);
 ```
+
+**Godot:**
+```gdscript
+await get_tree().create_timer(0.5).timeout
 ```
 
+**Rust:**
+```rust
+std::thread::sleep(std::time::Duration::from_millis(500));
+```
 
+----------
 
+**AI Prompt:**
+```
+Comment puis-je faire attendre le langage {Ajoute ton langage ici} pendant n millisecondes ?
+```
 
+**Indice de l’exercice :**  
+> Faire clignoter la LED 3 fois.
 
+**But de l’exercice :**  
+> Apprendre ce qu’est une valeur vrai ou faux, que l’on appelle un boolean, et apprendre à faire attendre son code.
