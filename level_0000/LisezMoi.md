@@ -257,7 +257,9 @@ Je vous laisse travailler.
 On se retourve dans le niveau 1  
 Quand vous aurez trouvez comment envoyer le message "Hello World" au jeu  
 
-Niveau suivant: https://github.com/EloiStree/WikiCodeLabTV/blob/main/level_0001/LisezMoi.md
+Dans le langage que vous aurez choisi.
+
+**Niveau suivant:** https://github.com/EloiStree/WikiCodeLabTV/blob/main/level_0001/LisezMoi.md
 
 --------------
   
