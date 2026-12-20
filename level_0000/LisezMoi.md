@@ -24,7 +24,7 @@ Mais ils ont tous les mêmes concepts de base.
 
 Si tu en connais un, tu peux lire/écrire les autres avec l'aide d'une IA.  
 
-Je t'invite à en choisir un, Pokémon 🐦‍🔥  
+Je t'invite à en choisir un Pokémon 🐦‍🔥  
 Choisis judicieusement 😋.  
 
 Si tu veux apprendre un langage pour les 10-20 années à venir : Rust (difficile)  
