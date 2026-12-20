@@ -212,10 +212,13 @@ Car maintenant, c'est à vous d'assembler les derniers bouts du puzzle.
 
 Je vais faire une vidéo de solution pour vous montrer si vous n'y arrivez pas.  
 
-Il y a une solution à tous les niveaux ici :     
-https://github.com/EloiStree/SolutionCodeLabTV     
-(Mais ne l'utilisez que si vous êtes perdu)     
 
+**Note pour la suite:**   
+Il y a une solution à tous les niveaux ici :       
+https://github.com/EloiStree/SolutionCodeLabTV       
+(Mais ne l'utilisez que si vous êtes perdu)   
+
+_N'hésitez pas à contribuer en créant un projet de solution sur GitHub dans ton language ;)_   
 
 
 
