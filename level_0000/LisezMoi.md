@@ -103,7 +103,6 @@ Nous, on veut juste envoyer les messages "Hello World"
 On va donc utiliser le code d'autres personnes qui connaissent ce que sont ASCII, les bytes et l'envoi de messages sur le réseau.
 Essayons en Python.
 
-Je vous donnerai une redirection pour tous les langages en bas de page.  
 
 On veut envoyer un text à une application, ici notre jeu.  
 C'est ce que l'on appelle le réseau : transporter des messages entre ordinateurs et applications.  
