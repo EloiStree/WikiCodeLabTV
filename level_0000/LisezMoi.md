@@ -152,7 +152,7 @@ le_message_en_utf8= "Hello World".encode("utf-8")
 Il ne reste plus qu'à lui envoyer un message.  
 Pour le moment, ne cherchez pas à comprendre ce que ça veut dire, mais ça ressemble à ça :  
 
-```
+``` py
 def envoyer_du_binaire(message_en_byte):
     with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as client:
         client.sendto( message_en_byte , ("127.0.0.1",2501) )
