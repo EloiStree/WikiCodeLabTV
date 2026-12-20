@@ -90,7 +90,7 @@ Essayons en Python.
 
 Je vous donnerai une redirection pour tous les langages en bas de page.  
 
-On veut envoyer un text à une application qui attend un message : le jeu.  
+On veut envoyer un text à une application, ici notre jeu.  
 C'est ce que l'on appelle le réseau : transporter des messages entre ordinateurs et applications.  
 
 On utilise donc le code d'un développeur qui sait ce qu'est le réseau.  
