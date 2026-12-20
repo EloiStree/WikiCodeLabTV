@@ -230,7 +230,7 @@ _N'hésitez pas à contribuer en créant un projet de solution sur GitHub dans t
 
 # Godot et Python/Rust
 
-Je vous conseille d'apprendre le Python, car il est simple et existera toujours Je vous conseille d'apprendre Python. C'est un langage simple à prendre en main, polyvalent et qui a toutes les chances d'être encore utilisé dans 20 ans.  
+Je vous conseille d'apprendre Python. C'est un langage simple à prendre en main, polyvalent et qui a toutes les chances d'être encore utilisé dans 20 ans.  
 
 Pour la suite, mes exemples seront en GDScript, car Godot fonctionne de la même manière sur toutes les plateformes :   
 - Linux, macOS, Raspberry Pi, Windows, Android, SteamOS…   
