@@ -1,3 +1,7 @@
+<img width="1170" height="641" alt="image" src="https://github.com/user-attachments/assets/8c06a624-451c-4cee-97cd-a04a13163ff9" />
+
+-------------
+
 # Bienvenue à toi 🥳
 
 Si tu ne sais pas parler anglais, c'est que tu es débutant.    
