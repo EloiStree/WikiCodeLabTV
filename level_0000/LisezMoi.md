@@ -15,6 +15,13 @@ Allons apprendre à coder.
 > Mais je vous invite à pratiquer le code.
 > Le cerveau est un muscle qui a besoin d’être entraîné pour retenir.
 
+**Telecharger le jeu:**
+https://github.com/EloiStree/CodeLabTV/releases
+
+**Code du jeu:**
+https://github.com/EloiStree/CodeLabTV     
+_Si vous voulez voir comment je l’ai créé._   
+
 ------------------
 
 Le but de mon jeu est de te faire pratiquer le code 🧑‍💻 en apprenant un peu sur la robotique 🤖  
