@@ -230,20 +230,25 @@ _N'hésitez pas à contribuer en créant un projet de solution sur GitHub dans t
 
 # Godot et Python/Rust
 
-Je vous conseille d'apprendre le Python, car il est simple et existera toujours dans 20 ans.     
+Je vous conseille d'apprendre le Python, car il est simple et existera toujours Je vous conseille d'apprendre Python. C'est un langage simple à prendre en main, polyvalent et qui a toutes les chances d'être encore utilisé dans 20 ans.  
 
-Mais mes exemples seront en GDScript pour la suite, car Godot tourne partout de la même manière :  
-Linux, Mac, Raspberry Pi, Windows, Android, Steam OS...     
-En plus d'être simple à installer.     
-  
-Si vous apprenez à coder pour gagner de l'argent.
-Je vous conseilles vivement le Rust.
+Pour la suite, mes exemples seront en GDScript, car Godot fonctionne de la même manière sur toutes les plateformes :   
+- Linux, macOS, Raspberry Pi, Windows, Android, SteamOS…   
 
-Encore plus si vous voulez faire de la robotique performante.  
-C'est un language très difficile, mais "beau".
-Basicement, c'est une garantie pour votre avenir.
+Autre avantage : Godot est très simple à installer.   
 
-(Note : mes étudiants adultes sont sur C# pour Unity )  
+**Si votre objectif est d'apprendre à programmer pour en faire votre métier et gagner de l'argent, je vous conseille vivement Rust.**   
+
+C'est le langage que j'aurais choisi si je commençais à apprendre la programmation aujourd'hui.    
+
+J'ai commencé avec Java ☕.   
+Une autre époque ! 🤪    
+
+Rust fonctionne particulièrement bien sur ESP32, Arduino et Micro:bit. C'est ce que l'on appelle la programmation embarquée.
+
+C'est un langage exigeant, mais aussi très élégant. Un langage que je trouve particulièrement beau.
+
+*Note : mes étudiants adultes travaillent quant à eux avec C# et Unity.*
 
 
 # Rendez vous dans le niveau 0001
