@@ -192,12 +192,12 @@ Allons sur le site de Python :
 https://www.python.org/downloads/
   
 Et on va télécharger la version dont on a besoin.  
-<img width="485" height="180" alt="image" src="https://github.com/user-attachments/assets/53b49aed-3345-477a-bf9b-91bde09f59d9" />
-Ici, Windows dans mon exemple.  
-https://www.python.org/downloads/windows/  
+<img width="485" height="180" alt="image" src="https://github.com/user-attachments/assets/53b49aed-3345-477a-bf9b-91bde09f59d9" />    
+Ici, Windows dans mon exemple.     
+https://www.python.org/downloads/windows/     
 
 Il nous faut la version 64 bits qui s'installe toute seule.  
-<img width="390" height="283" alt="image" src="https://github.com/user-attachments/assets/c50a72e6-52f4-4be5-bcec-0e7403aceebd" />
+<img width="390" height="283" alt="image" src="https://github.com/user-attachments/assets/c50a72e6-52f4-4be5-bcec-0e7403aceebd" />    
 
 Et c'est parti pour installer Python.  
 
