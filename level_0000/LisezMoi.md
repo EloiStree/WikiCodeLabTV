@@ -232,11 +232,14 @@ Mais mes exemples seront en GDScript pour la suite, car Godot tourne partout de 
 Linux, Mac, Raspberry Pi, Windows, Android, Steam OS...     
 En plus d'être simple à installer.     
   
-Si vous apprenez à coder pour "travailler" et gagner de l'argent,  
-encore plus si vous voulez faire de la robotique performante,  
-c'est très difficile, mais c'est une garantie pour votre avenir d'apprendre le Rust.  
+Si vous apprenez à coder pour gagner de l'argent.
+Je vous conseilles vivement le Rust.
 
-(Note : mes étudiants adultes sont, eux, sur C# pour Unity.)  
+Encore plus si vous voulez faire de la robotique performante.  
+C'est un language très difficile, mais "beau".
+Basicement, c'est une garantie pour votre avenir.
+
+(Note : mes étudiants adultes sont sur C# pour Unity )  
 
 
 # Rendez vous dans le niveau 0001
