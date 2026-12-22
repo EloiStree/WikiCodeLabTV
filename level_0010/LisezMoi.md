@@ -4,3 +4,4 @@
 **Exercice :** Envoyer l’entier correspondant à l’indice Unicode de la bière 🍻 au format `bytes`.   
 
 🍻: https://www.compart.com/fr/unicode/U+1F37A    
+[240, 159, 141, 186]
