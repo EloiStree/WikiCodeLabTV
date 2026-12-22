@@ -1,2 +1,4 @@
-level_0000/LisezMoi.md
-<img width="1148" height="641" alt="image" src="https://github.com/user-attachments/assets/64e159fd-2e7b-417f-964d-ba7990d32194" />
+<img width="1014" height="637" alt="image" src="https://github.com/user-attachments/assets/0983b2db-3106-4875-b0d5-561662a2991b" />
+
+**Objectif :** Comprendre ce qu’est Unicode en manipulant des entiers.
+**Exercice :** Envoyer l’entier correspondant à l’indice Unicode de la bière 🍻 au format `bytes`.
