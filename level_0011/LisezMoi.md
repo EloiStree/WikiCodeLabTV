@@ -30,7 +30,7 @@ _(avec la police de caractères `vertical_6_bits_b64.ttf`)_
 
 Traduisez ce texte :
 
-*(Ajouter plus tard un texte UTF-8 utilisant la compression BRGBYCPW256.)*
+*(Ajouter plus tard un texte UTF-8 utilisant la compression BRGBYCPW256 pour le text `?v=dQw4w9WgXcQ` )*
 
 
 
