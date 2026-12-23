@@ -1,6 +1,6 @@
 # Level 0011: Font
 
-<img width="1152" height="641" alt="image" src="https://github.com/user-attachments/assets/b725b121-5bc0-4d36-aca4-71562da3b609" />
+<img width="1067" height="600" alt="image" src="https://github.com/user-attachments/assets/3e720c34-a981-44fd-aeb1-9767722b17af" />
 
 ## Goal
 
